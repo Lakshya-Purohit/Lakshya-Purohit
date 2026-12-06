@@ -145,7 +145,7 @@ const developer = {
 
 
 ---
-
+[![GeeksforGeeks Stats](https://gfgstatscard.vercel.app/lakshyapuric4s?theme=dark)](https://www.geeksforgeeks.org/profile/lakshyapuric4s)
 <div align="center">
 
 ### 📬 Let's Build Something
