@@ -146,9 +146,11 @@ const developer = {
 
 ---
 [![GeeksforGeeks Stats](https://gfgstatscard.vercel.app/lakshyapuric4s?theme=dark)](https://www.geeksforgeeks.org/profile/lakshyapuric4s)
-https://leetcode.com/u/dcN4dVmC3I/
-<div align="center">
 
+![LeetCode Stats](https://leetcard.jacoblin.cool/dcN4dVmC3I?theme=dark&font=Baloo&ext=heatmap)
+
+[View My LeetCode Profile](https://leetcode.com/u/dcN4dVmC3I/)<div align="center">
+---
 ### 📬 Let's Build Something
 
 **[lakshya.purohit.2105@gmail.com](mailto:lakshya.purohit.2105@gmail.com)** · Jaipur, India
